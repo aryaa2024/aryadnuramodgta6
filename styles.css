@@ -2116,3 +2116,169 @@ strong { color: var(--ink); font-weight: 600; }
   .menu-panel__title { font-size: 38px; }
   .menu-preview { transform: none; }
 }
+/* ===== v3: visual picker (gambar mobil & senjata) ===== */
+.menu-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.search-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #0f0f12;
+  border: 1px solid #2d2d34;
+  border-radius: 8px;
+  min-width: min(100%, 340px);
+  color: #8f8d89;
+}
+.search-wrap:focus-within {
+  border-color: rgba(255,122,61,0.65);
+  box-shadow: 0 0 0 4px rgba(255,122,61,0.08);
+}
+.search-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--ink);
+  font-size: 13px;
+  min-width: 0;
+}
+.search-input::placeholder { color: #66656b; }
+.menu-toolbar__hint { font-size: 12px; color: var(--ink-dim); }
+
+/* Grid */
+.mod-grid--cards { display: flex; flex-direction: column; gap: 10px; }
+.mod-grid--thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* Card rows (karakter/outfit/uang/world) */
+.pick-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 10px;
+  text-align: left;
+  transition: all var(--transition);
+}
+.pick-row:hover { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.14); transform: translateX(2px); }
+.pick-row.is-on { background: rgba(182,255,106,0.05); border-color: rgba(182,255,106,0.28); box-shadow: inset 3px 0 0 var(--lime); }
+.pick-row__icon {
+  width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
+  background: rgba(255,122,61,0.08); border: 1px solid rgba(255,122,61,0.18); border-radius: 10px;
+  color: var(--accent); flex-shrink: 0;
+}
+.pick-row__icon svg { width: 22px; height: 22px; }
+.pick-row__text { min-width: 0; flex: 1; }
+.pick-row__top { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; margin-bottom: 4px; }
+.pick-row__name { display: block; font-size: 15px; font-weight: 600; color: #efebe6; line-height: 1.3; }
+.pick-row__meta { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #7d7b78; flex-shrink: 0; }
+.pick-row.is-on .pick-row__meta { color: #a6d989; }
+.pick-row__desc { display: block; font-size: 12px; line-height: 1.7; color: var(--ink-muted); }
+.pick-row__check {
+  width: 24px; height: 24px; border-radius: 50%; border: 1px solid #3e3e46; background: #141418;
+  display: inline-flex; align-items: center; justify-content: center; color: #111; flex-shrink: 0; margin-left: 6px;
+}
+.pick-row__check svg { width: 13px; height: 13px; opacity: 0; transform: scale(0.5); transition: all var(--transition); }
+.pick-row.is-on .pick-row__check { background: var(--lime); border-color: var(--lime); }
+.pick-row.is-on .pick-row__check svg { opacity: 1; transform: scale(1); }
+
+/* Thumbnail cards (mobil/senjata with images) */
+.pick-card {
+  background: #141418;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  transition: all var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.pick-card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,0.2); box-shadow: 0 14px 34px rgba(0,0,0,0.25); }
+.pick-card.is-on { border-color: rgba(182,255,106,0.55); box-shadow: 0 0 0 1px rgba(182,255,106,0.25), 0 14px 34px rgba(0,0,0,0.25); }
+.pick-card__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(180deg, #23232a 0%, #141418 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.pick-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.45));
+  transition: transform 0.35s ease;
+}
+.pick-card:hover .pick-card__img { transform: scale(1.03); }
+.pick-card__imgph { width: 100%; height: 100%; background: #1a1a1f; }
+.pick-card__check {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: rgba(10,10,12,0.55);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #111;
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(4px);
+}
+.pick-card__check svg { width: 13px; height: 13px; opacity: 0; transform: scale(0.5); transition: all var(--transition); }
+.pick-card.is-on .pick-card__check { background: var(--lime); border-color: var(--lime); }
+.pick-card.is-on .pick-card__check svg { opacity: 1; transform: scale(1); }
+.pick-card__body { padding: 12px 12px 14px; }
+.pick-card__meta { display: block; font-size: 9px; font-weight: 800; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 6px; }
+.pick-card__name {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ece9e4;
+  line-height: 1.4;
+  min-height: 2.8em;
+}
+.pick-card.is-on .pick-card__name { color: #f5ffe9; }
+
+.empty-state {
+  padding: 28px 20px;
+  border: 1px dashed rgba(255,255,255,0.14);
+  border-radius: 10px;
+  color: var(--ink-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 1280px) {
+  .mod-grid--thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 980px) {
+  .mod-grid--thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .mod-grid--thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .search-wrap { min-width: 100%; }
+  .pick-row__top { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+@media (max-width: 420px) {
+  .mod-grid--thumbs { grid-template-columns: 1fr 1fr; }
+  .pick-card__name { font-size: 12px; }
+}
+.pick-row__icon--avatar { padding: 0; overflow: hidden; background: #1a1a1f; }
+.pick-row__icon--avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }

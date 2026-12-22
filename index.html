@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AryaDnura GTA 6 Mod untuk PS5 ORI — pilih menu mod karakter, mobil, senjata, uang, dan lainnya. Langganan member Rp 1.200.000 free update." />
+  <meta name="description" content="AryaDnura GTA 6 Mod Menu PS5 ORI — pilih karakter, mobil, senjata, dan outfit. Langganan member Rp 1.200.000 free update." />
   <title>AryaDnura — GTA 6 Mod Menu PS5 ORI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,12 +19,7 @@
     <a class="brand" href="#home" aria-label="AryaDnura beranda">
       <span class="brand__mark" aria-hidden="true">
         <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#FF7A3D"/>
-              <stop offset="100%" stop-color="#FF2E8A"/>
-            </linearGradient>
-          </defs>
+          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF7A3D"/><stop offset="100%" stop-color="#FF2E8A"/></linearGradient></defs>
           <path d="M16 2L28 9v14l-12 7L4 23V9l12-7z" stroke="url(#lg)" stroke-width="1.5" fill="rgba(255,122,61,0.08)"/>
           <path d="M11 21l5-12 5 12M12.8 17.5h6.4" stroke="url(#lg)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -34,66 +29,43 @@
         <span class="brand__sub">GTA 6 MOD MENU</span>
       </span>
     </a>
-
     <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">
       <span></span><span></span>
     </button>
-
     <nav class="nav" id="mainNav">
       <a class="nav__link" href="#menu">Menu Mod</a>
       <a class="nav__link" href="#member">Member</a>
-      <a class="nav__link" href="#cara">Cara Kerja</a>
-      <a class="nav__link nav__link--cta" href="#order">
-        <span class="dot-live" aria-hidden="true"></span>
-        Langganan
-      </a>
+      <a class="nav__link nav__link--cta" href="#order"><span class="dot-live" aria-hidden="true"></span>Langganan</a>
     </nav>
   </header>
 
   <main id="home">
     <section class="hero hero--menu">
       <div class="hero__content">
-        <p class="eyebrow hero__eyebrow">
-          <span class="eyebrow__line" aria-hidden="true"></span>
-          <span>PS5 ORIGINAL &bull; SAVE MOD SERVICE</span>
-        </p>
+        <p class="eyebrow hero__eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>PS5 ORIGINAL &bull; SAVE MOD SERVICE</span></p>
         <h1 class="hero__title">
           <span class="hero__title-top">GTA VI</span>
           <span class="hero__title-mid">MOD MENU</span>
           <span class="hero__title-bot">by <span class="text-gradient">AryaDnura</span></span>
         </h1>
         <p class="hero__lead">
-          Pilih sendiri mod yang kamu mau — dari <strong>karakter, mobil, senjata, uang</strong>,
-          sampai setting world. Kayak menu mod, tapi rapi dan gampang. Setelah pilih,
-          lanjut langganan member buat dapet <strong>free update</strong>.
+          Pilih sendiri mod-nya kayak menu: <strong>karakter, outfit/baju, mobil, senjata</strong>, sampai uang & progress.
+          Tinggal centang yang kamu mau, lalu lanjut <strong>langganan member Rp 1.200.000 (free update)</strong>.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#menu">
-            <span>Buka Menu Mod</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+          <a class="btn btn--primary" href="#menu"><span>Buka Menu Mod</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="btn btn--ghost" href="#member">Lihat Harga Member</a>
         </div>
-
         <div class="hero__stats">
-          <div class="stat">
-            <span class="stat__num" id="statMods">0</span>
-            <span class="stat__label">Item Mod</span>
-          </div>
+          <div class="stat"><span class="stat__num" id="statItems">0</span><span class="stat__label">Item Pilihan</span></div>
           <div class="stat__divider" aria-hidden="true"></div>
-          <div class="stat">
-            <span class="stat__num stat__num--static">PS5</span>
-            <span class="stat__label">Khusus Original</span>
-          </div>
+          <div class="stat"><span class="stat__num stat__num--static">PS5</span><span class="stat__label">Khusus Original</span></div>
           <div class="stat__divider" aria-hidden="true"></div>
-          <div class="stat">
-            <span class="stat__num stat__num--static">FREE</span>
-            <span class="stat__label">Update (Member)</span>
-          </div>
+          <div class="stat"><span class="stat__num stat__num--static">FREE</span><span class="stat__label">Update (Member)</span></div>
         </div>
       </div>
 
-      <div class="hero__visual" aria-hidden="true">
+      <div class="hero__visual">
         <div class="menu-preview">
           <div class="menu-preview__top">
             <div class="menu-preview__dots"><span></span><span></span><span></span></div>
@@ -103,36 +75,18 @@
           <div class="menu-preview__body">
             <div class="mp-side">
               <div class="mp-side__item is-active"><span class="mp-side__icon">◈</span><span>Karakter</span></div>
-              <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>Kendaraan</span></div>
+              <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>Outfit / Baju</span></div>
+              <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>Mobil</span></div>
               <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>Senjata</span></div>
               <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>Uang & Progress</span></div>
-              <div class="mp-side__item"><span class="mp-side__icon">◈</span><span>World</span></div>
             </div>
             <div class="mp-main">
-              <div class="mp-main__head">
-                <span>KARAKTER</span>
-                <span class="mp-main__count">6 item</span>
-              </div>
-              <div class="mp-row is-on">
-                <span class="mp-row__label">Max Health & Armor</span>
-                <span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span>
-              </div>
-              <div class="mp-row is-on">
-                <span class="mp-row__label">Outfit Pack Unlock</span>
-                <span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span>
-              </div>
-              <div class="mp-row">
-                <span class="mp-row__label">Wanted Level Clean</span>
-                <span class="mp-toggle"><span class="mp-toggle__knob"></span></span>
-              </div>
-              <div class="mp-row is-on">
-                <span class="mp-row__label">Stat Karakter Max</span>
-                <span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span>
-              </div>
-              <div class="mp-row">
-                <span class="mp-row__label">Ability / Skill Boost</span>
-                <span class="mp-toggle"><span class="mp-toggle__knob"></span></span>
-              </div>
+              <div class="mp-main__head"><span>PILIH MOD</span><span class="mp-main__count">tinggal centang</span></div>
+              <div class="mp-row is-on"><span class="mp-row__label">Jason — Max Stats</span><span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span></div>
+              <div class="mp-row is-on"><span class="mp-row__label">Lucia — Outfit Unlock</span><span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span></div>
+              <div class="mp-row is-on"><span class="mp-row__label">Mobil Sport / Rare</span><span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span></div>
+              <div class="mp-row"><span class="mp-row__label">Senjata Full Pack</span><span class="mp-toggle"><span class="mp-toggle__knob"></span></span></div>
+              <div class="mp-row is-on"><span class="mp-row__label">Uang Max</span><span class="mp-toggle is-on"><span class="mp-toggle__knob"></span></span></div>
             </div>
           </div>
           <div class="menu-preview__foot">
@@ -146,21 +100,17 @@
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
         <span>ARYADNURA</span><span class="marquee__star">&#10038;</span>
-        <span>GTA 6 MOD MENU</span><span class="marquee__star">&#10038;</span>
         <span>PILIH KARAKTER</span><span class="marquee__star">&#10038;</span>
+        <span>PILIH BAJU</span><span class="marquee__star">&#10038;</span>
         <span>PILIH MOBIL</span><span class="marquee__star">&#10038;</span>
+        <span>PILIH SENJATA</span><span class="marquee__star">&#10038;</span>
         <span>FREE UPDATE</span><span class="marquee__star">&#10038;</span>
         <span>PS5 ORI</span><span class="marquee__star">&#10038;</span>
         <span>ARYADNURA</span><span class="marquee__star">&#10038;</span>
-        <span>GTA 6 MOD MENU</span><span class="marquee__star">&#10038;</span>
         <span>PILIH KARAKTER</span><span class="marquee__star">&#10038;</span>
+        <span>PILIH BAJU</span><span class="marquee__star">&#10038;</span>
         <span>PILIH MOBIL</span><span class="marquee__star">&#10038;</span>
-        <span>FREE UPDATE</span><span class="marquee__star">&#10038;</span>
-        <span>PS5 ORI</span><span class="marquee__star">&#10038;</span>
-        <span>ARYADNURA</span><span class="marquee__star">&#10038;</span>
-        <span>GTA 6 MOD MENU</span><span class="marquee__star">&#10038;</span>
-        <span>PILIH KARAKTER</span><span class="marquee__star">&#10038;</span>
-        <span>PILIH MOBIL</span><span class="marquee__star">&#10038;</span>
+        <span>PILIH SENJATA</span><span class="marquee__star">&#10038;</span>
         <span>FREE UPDATE</span><span class="marquee__star">&#10038;</span>
         <span>PS5 ORI</span><span class="marquee__star">&#10038;</span>
       </div>
@@ -170,12 +120,12 @@
         <div>
           <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Menu Mod</span></p>
           <h2 class="section__title">Pilih sendiri <span class="text-gradient">mod kamu.</span></h2>
-          <p class="section__lead">Centang mod yang kamu mau dari tiap kategori. Kayak menu — tinggal pilih, nanti langsung masuk ke daftar pesanan.</p>
+          <p class="section__lead">Tinggal pilih dari daftar: karakter, outfit/baju, mobil, senjata, dan lainnya. Yang kamu centang otomatis masuk ke pesanan.</p>
         </div>
         <div class="section__head-aside">
           <div class="selected-pill">
             <span class="selected-pill__dot" aria-hidden="true"></span>
-            <span><strong id="selectedCount">0</strong> mod dipilih</span>
+            <span><strong id="selectedCount">0</strong> dipilih</span>
           </div>
         </div>
       </div>
@@ -184,59 +134,39 @@
         <aside class="menu-cats" aria-label="Kategori mod">
           <p class="menu-cats__label">Kategori</p>
           <button class="cat-btn is-active" data-cat="karakter">
-            <span class="cat-btn__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke-linecap="round"/></svg>
-            </span>
-            <span class="cat-btn__text">
-              <span class="cat-btn__name">Karakter</span>
-              <span class="cat-btn__desc">Stat, outfit, ability</span>
-            </span>
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke-linecap="round"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">Karakter</span><span class="cat-btn__desc">Jason & Lucia</span></span>
             <span class="cat-btn__count" id="count-karakter">0</span>
           </button>
-          <button class="cat-btn" data-cat="kendaraan">
-            <span class="cat-btn__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 14 7 8h10l2 6M5 14h14M5 14v4h2m10-4v4h2M7.5 16h.01M16.5 16h.01" stroke-linecap="round"/></svg>
-            </span>
-            <span class="cat-btn__text">
-              <span class="cat-btn__name">Kendaraan</span>
-              <span class="cat-btn__desc">Mobil, motor, garasi</span>
-            </span>
-            <span class="cat-btn__count" id="count-kendaraan">0</span>
+          <button class="cat-btn" data-cat="outfit">
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 4 4 7l2 3 2-1v10h8V9l2 1 2-3-4-3-1 2h-6L8 4Z" stroke-linejoin="round"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">Outfit / Baju</span><span class="cat-btn__desc">Pakaian & style</span></span>
+            <span class="cat-btn__count" id="count-outfit">0</span>
+          </button>
+          <button class="cat-btn" data-cat="mobil">
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 14 7 8h10l2 6M5 14h14M5 14v4h2m10-4v4h2M7.5 16h.01M16.5 16h.01" stroke-linecap="round"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">Mobil</span><span class="cat-btn__desc">Pilih mobil favorit</span></span>
+            <span class="cat-btn__count" id="count-mobil">0</span>
           </button>
           <button class="cat-btn" data-cat="senjata">
-            <span class="cat-btn__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10h13l2-2h3v4h-2l-1 2h-2v4h-3v-4H9l-1 3H5v-3H3v-4Z" stroke-linejoin="round"/></svg>
-            </span>
-            <span class="cat-btn__text">
-              <span class="cat-btn__name">Senjata</span>
-              <span class="cat-btn__desc">Arsenal, ammo, melee</span>
-            </span>
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10h13l2-2h3v4h-2l-1 2h-2v4h-3v-4H9l-1 3H5v-3H3v-4Z" stroke-linejoin="round"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">Senjata</span><span class="cat-btn__desc">Pistol, rifle, melee</span></span>
             <span class="cat-btn__count" id="count-senjata">0</span>
           </button>
           <button class="cat-btn" data-cat="uang">
-            <span class="cat-btn__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9h.01M17 15h.01" stroke-linecap="round"/></svg>
-            </span>
-            <span class="cat-btn__text">
-              <span class="cat-btn__name">Uang & Progress</span>
-              <span class="cat-btn__desc">Cash, unlock, story</span>
-            </span>
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9h.01M17 15h.01" stroke-linecap="round"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">Uang & Progress</span><span class="cat-btn__desc">Cash, unlock, story</span></span>
             <span class="cat-btn__count" id="count-uang">0</span>
           </button>
           <button class="cat-btn" data-cat="world">
-            <span class="cat-btn__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.5-4-9s1.5-6.5 4-9Z"/></svg>
-            </span>
-            <span class="cat-btn__text">
-              <span class="cat-btn__name">World</span>
-              <span class="cat-btn__desc">Cuaca, wanted, map</span>
-            </span>
+            <span class="cat-btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.5-4-9s1.5-6.5 4-9Z"/></svg></span>
+            <span class="cat-btn__text"><span class="cat-btn__name">World / Lainnya</span><span class="cat-btn__desc">Wanted, cuaca, dll</span></span>
             <span class="cat-btn__count" id="count-world">0</span>
           </button>
 
           <div class="menu-cats__note">
-            <p class="menu-cats__note-title">Tips</p>
-            <p class="menu-cats__note-text">Pilih sebanyak yang kamu mau. Semua pilihan bisa dibawa ke paket member.</p>
+            <p class="menu-cats__note-title">Cara pakai</p>
+            <p class="menu-cats__note-text">Klik item untuk memilih. Bisa pilih banyak. Setelah itu klik <strong>Langganan Member</strong>.</p>
           </div>
         </aside>
 
@@ -246,13 +176,19 @@
               <p class="menu-panel__eyebrow">KATEGORI</p>
               <h3 class="menu-panel__title" id="panelTitle">Karakter</h3>
             </div>
-            <div class="menu-panel__meta">
-              <span id="panelMeta">0 / 0 aktif</span>
-            </div>
+            <div class="menu-panel__meta"><span id="panelMeta">0 / 0 dipilih</span></div>
           </div>
-          <p class="menu-panel__desc" id="panelDesc">Atur karakter kamu biar lebih kuat, keren, dan siap action.</p>
+          <p class="menu-panel__desc" id="panelDesc">Pilih karakter dan mod yang mau dipasang.</p>
 
-          <div class="mod-list" id="modList" aria-label="Daftar mod">
+          <div class="menu-toolbar">
+            <label class="search-wrap" for="searchInput">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <input id="searchInput" class="search-input" type="search" placeholder="Cari mobil / senjata / item..." autocomplete="off" />
+            </label>
+            <span class="menu-toolbar__hint" id="panelHint">Klik untuk pilih</span>
+          </div>
+
+          <div class="mod-grid" id="modGrid" aria-label="Daftar mod">
             <!-- rendered by JS -->
           </div>
         </div>
@@ -260,38 +196,32 @@
         <aside class="order-panel">
           <div class="order-panel__head">
             <p class="order-panel__eyebrow">Daftar Pilihanmu</p>
-            <h3 class="order-panel__title">Mod yang dipilih</h3>
+            <h3 class="order-panel__title">Mod dipilih</h3>
           </div>
-
           <div class="order-panel__body">
             <div class="order-picked" id="orderPicked">
-              <p class="order-picked__empty">Belum ada mod dipilih. Klik mod di menu untuk menambahkan.</p>
+              <p class="order-picked__empty">Belum ada yang dipilih. Klik item di menu untuk menambahkan.</p>
             </div>
           </div>
-
           <div class="order-panel__total">
             <span class="order-panel__total-label">Total dipilih</span>
-            <span class="order-panel__total-value"><strong id="totalPicked">0</strong> mod</span>
+            <span class="order-panel__total-value"><strong id="totalPicked">0</strong> item</span>
           </div>
-
           <div class="member-cta">
             <div class="member-cta__badge">Member AryaDnura</div>
-            <div class="member-cta__price">
-              <span class="member-cta__rp">Rp</span>
-              <span class="member-cta__amount">1.200.000</span>
-            </div>
+            <div class="member-cta__price"><span class="member-cta__rp">Rp</span><span class="member-cta__amount">1.200.000</span></div>
             <p class="member-cta__per">Langganan member &bull; <span class="text-accent">Free update</span></p>
             <ul class="member-cta__list">
-              <li><span class="check" aria-hidden="true"></span>Semua menu mod bisa request</li>
+              <li><span class="check" aria-hidden="true"></span>Request karakter, mobil, baju, senjata</li>
               <li><span class="check" aria-hidden="true"></span>Free update mod/menu baru</li>
               <li><span class="check" aria-hidden="true"></span>Khusus PS5 Original</li>
               <li><span class="check" aria-hidden="true"></span>Support & konsultasi</li>
             </ul>
             <a class="btn btn--primary btn--full" id="goOrderBtn" href="#order">
-              <span>Lanjut Langganan Member</span>
+              <span>Lanjut Langganan</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <p class="member-cta__small">Pilih mod dulu biar pesananmu otomatis masuk ke chat.</p>
+            <p class="member-cta__small">Pilihanmu otomatis masuk ke pesan WhatsApp.</p>
           </div>
         </aside>
       </div>
@@ -301,88 +231,34 @@
         <div>
           <p class="eyebrow eyebrow--center"><span class="eyebrow__line" aria-hidden="true"></span><span>Langganan Member</span><span class="eyebrow__line" aria-hidden="true"></span></p>
           <h2 class="section__title">Satu harga, <span class="text-gradient">free update.</span></h2>
-          <p class="section__lead">Akses layanan mod menu AryaDnura untuk PS5 ORI. Pilih mod sesukamu, dan tetap dapat update ke depannya.</p>
+          <p class="section__lead">Jadi member AryaDnura: bebas pilih menu mod GTA VI untuk PS5 ORI, plus dapat update berikutnya.</p>
         </div>
       </div>
-
       <div class="member-card">
         <div class="member-card__left">
           <p class="member-card__label">ARYADNURA MEMBER</p>
           <h3 class="member-card__title">GTA 6 Mod Menu <span class="text-gradient">All Access</span></h3>
-          <p class="member-card__desc">Cocok buat yang mau pengalaman GTA VI lebih bebas. Tinggal pilih menu mod (karakter, mobil, senjata, uang, world) dan kami proseskan untuk PS5 ORI kamu.</p>
+          <p class="member-card__desc">Pilih karakter (Jason/Lucia), outfit/baju, mobil favorit, senjata, uang, sampai world setting. Semua direkap dari menu pilihan kamu.</p>
           <div class="member-card__perks">
-            <div class="perk">
-              <span class="perk__icon" aria-hidden="true">&#10038;</span>
-              <div>
-                <p class="perk__title">Pilih menu sesuka kamu</p>
-                <p class="perk__desc">Karakter, kendaraan, senjata, uang, sampai world.</p>
-              </div>
-            </div>
-            <div class="perk">
-              <span class="perk__icon" aria-hidden="true">&#10038;</span>
-              <div>
-                <p class="perk__title">Free update</p>
-                <p class="perk__desc">Dapat update pilihan mod/menu baru tanpa biaya tambahan.</p>
-              </div>
-            </div>
-            <div class="perk">
-              <span class="perk__icon" aria-hidden="true">&#10038;</span>
-              <div>
-                <p class="perk__title">Khusus PS5 Original</p>
-                <p class="perk__desc">Fokus untuk PS5 ORI, proses rapi dan dibantu sampai beres.</p>
-              </div>
-            </div>
+            <div class="perk"><span class="perk__icon" aria-hidden="true">&#10038;</span><div><p class="perk__title">Pilih menu sesuka kamu</p><p class="perk__desc">Karakter, baju/outfit, mobil, senjata, uang, world.</p></div></div>
+            <div class="perk"><span class="perk__icon" aria-hidden="true">&#10038;</span><div><p class="perk__title">Free update</p><p class="perk__desc">Dapat update pilihan mod/menu baru tanpa biaya tambahan.</p></div></div>
+            <div class="perk"><span class="perk__icon" aria-hidden="true">&#10038;</span><div><p class="perk__title">Khusus PS5 Original</p><p class="perk__desc">Fokus PS5 ORI, proses rapi dan dibantu sampai beres.</p></div></div>
           </div>
         </div>
         <div class="member-card__right">
           <div class="member-card__pricebox">
             <p class="member-card__price-label">Harga Langganan</p>
-            <div class="member-card__price">
-              <span class="member-card__rp">Rp</span>
-              <span class="member-card__amount">1.200.000</span>
-            </div>
-            <p class="member-card__price-note">sekali bayar / member</p>
+            <div class="member-card__price"><span class="member-card__rp">Rp</span><span class="member-card__amount">1.200.000</span></div>
+            <p class="member-card__price-note">member / free update</p>
           </div>
           <ul class="member-card__list">
-            <li><span class="check" aria-hidden="true"></span>Request menu mod (karakter, mobil, dll)</li>
+            <li><span class="check" aria-hidden="true"></span>Request menu mod (karakter, mobil, baju, senjata)</li>
             <li><span class="check" aria-hidden="true"></span>Free update berikutnya</li>
             <li><span class="check" aria-hidden="true"></span>Prioritas proses</li>
             <li><span class="check" aria-hidden="true"></span>Konsultasi & support</li>
           </ul>
           <a class="btn btn--primary btn--full" href="#order" id="memberOrderBtn">Langganan Sekarang</a>
-          <p class="member-card__small">*Syarat & ketentuan berlaku. Untuk PS5 Original.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="cara">
-      <div class="section__head">
-        <div>
-          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Cara Kerja</span></p>
-          <h2 class="section__title">Pilih, chat, <span class="text-gradient">beres.</span></h2>
-          <p class="section__lead">Alurnya simpel. Kamu tinggal pilih modnya, kami bantu prosesnya.</p>
-        </div>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="step__num">01</div>
-          <h3 class="step__title">Pilih Menu Mod</h3>
-          <p class="step__desc">Centang mod yang kamu mau: karakter, mobil, senjata, uang, atau world.</p>
-        </div>
-        <div class="step">
-          <div class="step__num">02</div>
-          <h3 class="step__title">Klik Langganan</h3>
-          <p class="step__desc">Setelah pilih, klik tombol langganan member (Rp 1,2jt, free update).</p>
-        </div>
-        <div class="step">
-          <div class="step__num">03</div>
-          <h3 class="step__title">Chat WhatsApp</h3>
-          <p class="step__desc">Daftar pilihanmu otomatis masuk ke pesan WhatsApp. Tinggal kirim.</p>
-        </div>
-        <div class="step">
-          <div class="step__num">04</div>
-          <h3 class="step__title">Diproses & Update</h3>
-          <p class="step__desc">Mod diproses untuk PS5 ORI kamu. Sebagai member, kamu dapat free update.</p>
+          <p class="member-card__small">*Untuk PS5 Original. S&K berlaku.</p>
         </div>
       </div>
     </section>
@@ -391,15 +267,14 @@
       <div class="contact">
         <div class="contact__copy">
           <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Order / Langganan</span></p>
-          <h2 class="section__title">Gas jadi<br><span class="text-gradient">member.</span></h2>
-          <p class="section__lead">Cek lagi pilihan mod kamu, isi nomor WA tujuan, lalu kirim. Pesanan akan otomatis berisi daftar mod yang kamu pilih.</p>
+          <h2 class="section__title">Kirim pilihan<br><span class="text-gradient">kamu.</span></h2>
+          <p class="section__lead">Cek pilihanmu, lalu chat WhatsApp. Pesan otomatis berisi daftar mod yang dipilih + paket member.</p>
           <div class="contact__points">
-            <div class="cpoint"><span class="cpoint__icon" aria-hidden="true">&#9670;</span><span>Harga member <strong>Rp 1.200.000</strong></span></div>
-            <div class="cpoint"><span class="cpoint__icon" aria-hidden="true">&#9670;</span><span><strong>Free update</strong> mod/menu baru</span></div>
+            <div class="cpoint"><span class="cpoint__icon" aria-hidden="true">&#9670;</span><span>Member <strong>Rp 1.200.000</strong></span></div>
+            <div class="cpoint"><span class="cpoint__icon" aria-hidden="true">&#9670;</span><span><strong>Free update</strong></span></div>
             <div class="cpoint"><span class="cpoint__icon" aria-hidden="true">&#9670;</span><span>Khusus <strong>PS5 Original</strong></span></div>
           </div>
         </div>
-
         <div class="contact__card">
           <div class="order-summary">
             <div class="order-summary__head">
@@ -407,31 +282,23 @@
               <button class="order-summary__clear" id="clearSelection" type="button">Reset</button>
             </div>
             <div class="order-summary__list" id="orderList">
-              <p class="order-summary__empty">Belum ada mod dipilih. <a href="#menu">Pilih dari menu</a>.</p>
+              <p class="order-summary__empty">Belum ada yang dipilih. <a href="#menu">Pilih dari menu</a>.</p>
             </div>
             <div class="order-summary__member">
-              <div class="order-summary__member-row">
-                <span>Paket</span>
-                <strong>Member AryaDnura (Free Update)</strong>
-              </div>
-              <div class="order-summary__member-row">
-                <span>Harga</span>
-                <strong class="text-accent">Rp 1.200.000</strong>
-              </div>
+              <div class="order-summary__member-row"><span>Paket</span><strong>Member AryaDnura (Free Update)</strong></div>
+              <div class="order-summary__member-row"><span>Harga</span><strong class="text-accent">Rp 1.200.000</strong></div>
             </div>
           </div>
-
           <div class="contact__field">
             <label class="contact__label" for="waNumber">Nomor WhatsApp tujuan</label>
             <input class="contact__input" id="waNumber" type="tel" placeholder="Contoh: 628123456789" value="628123456789" />
             <p class="contact__hint">Ganti dengan nomor WA kamu (format 62...).</p>
           </div>
-
           <a class="btn btn--primary btn--full btn--wa" id="waBtn" href="#" target="_blank" rel="noopener">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             <span>Chat WhatsApp & Langganan</span>
           </a>
-          <p class="contact__small">Pesan WA akan otomatis berisi daftar mod yang kamu pilih + paket member Rp 1.200.000 (free update).</p>
+          <p class="contact__small">Otomatis kirim daftar pilihanmu + paket member Rp 1.200.000 (free update).</p>
         </div>
       </div>
     </section>
@@ -443,17 +310,18 @@
       <span class="footer__tag">GTA 6 MOD MENU &bull; PS5 ORI</span>
     </div>
     <p class="footer__copy">&copy; <span id="year"></span> AryaDnura. Layanan mod menu GTA VI untuk PS5 Original. Member Rp 1.200.000 — free update.</p>
-    <p class="footer__disclaimer">Bukan produk resmi. GTA dan merek terkait adalah milik pemegang hak cipta masing-masing. Layanan ini tidak berafiliasi dengan Rockstar Games atau Take-Two Interactive.</p>
+    <p class="footer__disclaimer">Bukan produk resmi. GTA dan merek terkait milik pemegang hak cipta masing-masing. Tidak berafiliasi dengan Rockstar Games / Take-Two. Gambar item (kendaraan/senjata) diambil dari katalog SaveGarage demo sebagai referensi tampilan.</p>
   </footer>
 
   <div class="order-bar" id="orderBar">
     <div class="order-bar__info">
-      <span class="order-bar__count"><strong id="orderBarCount">0</strong> mod dipilih</span>
+      <span class="order-bar__count"><strong id="orderBarCount">0</strong> item dipilih</span>
       <span class="order-bar__hint">Member Rp 1,2jt • Free update</span>
     </div>
     <a class="btn btn--primary btn--sm" href="#order">Langganan</a>
   </div>
 
+  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
