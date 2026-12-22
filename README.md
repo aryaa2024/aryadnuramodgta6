@@ -1,31 +1,39 @@
-﻿# AryaDnura — GTA 6 Mod (PS5 ORI)
+﻿# AryaDnura — GTA 6 Mod Menu (PS5 ORI)
 
-Website katalog/menu mod GTA VI untuk layanan AryaDnura.  
-Fokus: tampilan katalog yang rapi & premium, pemilihan mod, lalu order via WhatsApp.
+Website menu mod GTA VI untuk layanan **AryaDnura** (PS5 Original).  
+Customer bisa pilih sendiri mod dari menu (karakter, kendaraan, senjata, uang & progress, world), lalu lanjut langganan member.
+
+## Konsep
+- Tampilan menu mod bergaya selector (kategori + toggle/pilih mod)
+- Customer centang mod yang diinginkan
+- Setelah pilih, diarahkan ke **Langganan Member**
+- Harga member: **Rp 1.200.000**
+- Benefit: **Free update**
 
 ## Fitur
-- Katalog mod GTA VI (filter kategori)
-- Pilih beberapa mod sekaligus
-- Pilihan paket (Starter / Sultan / Vice King)
-- Tombol order WhatsApp dengan pesan otomatis berisi daftar mod
-- Tampilan responsif (mobile & desktop)
-- Tanpa backend (static site)
+- Menu kategori: Karakter, Kendaraan, Senjata, Uang & Progress, World
+- Pilih banyak mod sekaligus
+- Ringkasan pilihan otomatis
+- Tombol WhatsApp dengan pesan otomatis (isi daftar mod + paket member)
+- Responsif (HP/desktop)
+- Static site (tanpa backend)
 
 ## Cara pakai
-1. Buka `index.html` di browser.
-2. Ganti nomor WhatsApp di bagian "Order Sekarang" (format `62...`).
-3. Pilih mod / paket, lalu klik **Chat via WhatsApp**.
+1. Buka website.
+2. Pilih mod dari menu.
+3. Ganti nomor WhatsApp tujuan (format `62...`) di bagian order.
+4. Klik **Chat WhatsApp & Langganan**.
 
-## Struktur
-- `index.html` — struktur halaman
-- `styles.css` — styling
-- `app.js` — data katalog + interaksi
+## Edit konten
+- Daftar mod & kategori: `app.js` (`CATEGORIES` dan `MODS`)
+- Harga member / teks: `app.js` (`PRICE_MEMBER_LABEL`) dan `index.html`
+- Nomor WA default: `app.js` (`WA_DEFAULT`) dan value input di `index.html`
 
-## Deploy (Cloudflare Pages)
-- Framework preset: `None`
+## Deploy
+Sudah bisa di-deploy sebagai Cloudflare Pages static site.
 - Build command: *(kosong)*
-- Build output directory: `/`
+- Output directory: `/`
 
 ## Catatan
-Website ini adalah katalog/menu layanan. Tidak terhubung langsung ke aplikasi SaveGarage.
-SaveGarage adalah alat terpisah; gunakan sesuai ketentuan dan lisensinya.
+Website ini adalah menu/katalog layanan (tidak terhubung langsung ke aplikasi SaveGarage).  
+Bukan produk resmi dan tidak berafiliasi dengan Rockstar Games / Take-Two Interactive.
