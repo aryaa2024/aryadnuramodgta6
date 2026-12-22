@@ -248,6 +248,15 @@ function visibleItems() {
   return list;
 }
 
+const CAT_ICON = { karakter: '🧑', baju: '👕', mobil: '🏎️', senjata: '🔫' };
+function placeholderHtml(cat) {
+  return `<div class="pick-card__placeholder"><span>${CAT_ICON[cat] || '🎮'}</span><small>Foto belum tersedia</small></div>`;
+}
+function mediaHtml(it) {
+  if (!it.img) return placeholderHtml(it.cat);
+  return `<img class="pick-card__img" src="${esc(it.img)}" alt="${esc(it.name)}" loading="lazy" />`;
+}
+
 function renderGrid() {
   if (!state.catalog) return;
   const list = visibleItems();
@@ -257,7 +266,7 @@ function renderGrid() {
     const on = state.selected.has(it.id);
     return `<button type="button" class="pick-card ${on ? 'is-on' : ''}" data-id="${esc(it.id)}" aria-pressed="${on}">
       <div class="pick-card__media">
-        <img class="pick-card__img" src="${esc(it.img)}" alt="${esc(it.name)}" loading="lazy" />
+        ${mediaHtml(it)}
         <span class="pick-card__check">${CHECK_SVG}</span>
       </div>
       <div class="pick-card__body">
@@ -345,6 +354,51 @@ function bind() {
   nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => {
     nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false');
   }));
+
+  // fallback kalau ada gambar yang gagal dimuat
+  document.addEventListener('error', (e) => {
+    const img = e.target;
+    if (!img || !img.classList || !img.classList.contains('pick-card__img')) return;
+    const card = img.closest('.pick-card');
+    const it = card && state.byId.get(card.dataset.id);
+    img.outerHTML = placeholderHtml(it ? it.cat : '');
+  }, true);
+
+  initMusic();
+}
+
+/* ===== MUSIC AUTOPLAY ===== */
+function initMusic() {
+  const audio = $('bgMusic');
+  const btn = $('musicToggle');
+  if (!audio || !btn) return;
+  if (CFG.musicSrc) audio.src = CFG.musicSrc;
+  let wantPlay = true;
+  audio.volume = 0.55;
+  const sync = () => {
+    btn.textContent = wantPlay ? '🔊' : '🔇';
+    btn.classList.toggle('is-muted', !wantPlay);
+    btn.setAttribute('aria-label', wantPlay ? 'Matikan musik' : 'Nyalakan musik');
+    btn.title = wantPlay ? 'Musik: aktif (klik untuk matikan)' : 'Musik: mati (klik untuk nyalakan)';
+  };
+  const tryPlay = () => { if (wantPlay) audio.play().catch(() => {}); };
+  tryPlay();
+  const unlock = () => {
+    if (wantPlay && audio.paused) tryPlay();
+    if (!audio.paused) {
+      document.removeEventListener('pointerdown', unlock);
+      document.removeEventListener('keydown', unlock);
+    }
+  };
+  document.addEventListener('pointerdown', unlock);
+  document.addEventListener('keydown', unlock);
+  btn.addEventListener('click', (e) => {
+    e.preventDefault(); e.stopPropagation();
+    wantPlay = !wantPlay;
+    if (wantPlay) tryPlay(); else audio.pause();
+    sync();
+  });
+  sync();
 }
 
 async function init() {
