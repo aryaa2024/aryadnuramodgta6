@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AryaDnura — GTA 6 Mod Menu PS5 ORI</title>
+  <meta name="description" content="AryaDnura GTA 6 Mod Menu untuk PS5 ORI. Katalog karakter, baju/outfit, mobil, dan senjata. Langganan member Rp 1.200.000, free update." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand__mark">AD</span>
+        <span class="brand__text"><strong>ARYADNURA</strong><small>GTA 6 MOD · PS5 ORI</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#top-member">Top Member</a>
+        <a href="#members">Daftar Member</a>
+        <a href="#menu">Menu Mod</a>
+        <a href="#cara-order">Cara Order</a>
+        <button class="btn btn--small btn--ghost" id="headerAuthBtn" type="button">Login Member</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> PS5 ORI · MEMBER ACCESS · FREE UPDATE</div>
+          <h1>GTA 6 <span>MOD MENU</span><br />ARYADNURA</h1>
+          <p class="hero-sub">Pilih karakter, outfit/baju, mobil, dan senjata favoritmu dari katalog lengkap <strong>1.447 item</strong>. Detail katalog terbuka khusus untuk member.</p>
+          <div class="price-pill">
+            <span class="price-pill__label">LANGGANAN MEMBER</span>
+            <strong id="priceLabel">Rp 1.200.000</strong>
+            <span class="price-pill__free">FREE UPDATE</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn--primary">Buka Menu Mod <span aria-hidden="true">↓</span></a>
+            <button type="button" class="btn btn--outline" id="heroAuthBtn">Login Member</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>30</strong><span>Karakter</span></div>
+            <div><strong>618</strong><span>Outfit / Baju</span></div>
+            <div><strong>603</strong><span>Mobil</span></div>
+            <div><strong>196</strong><span>Senjata</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__card hero-art__card--a">
+            <img src="assets/img/characters/gta6/renders/lucia-caminos-v3.webp" alt="" loading="eager" />
+            <span>LUCIA CAMINOS</span>
+          </div>
+          <div class="hero-art__card hero-art__card--b">
+            <img src="assets/img/gta6/vehicles/buffalo.webp" alt="" loading="eager" />
+            <span>BRAVADO '07 BUFFALO</span>
+          </div>
+          <div class="hero-art__stamp">MEMBER<br />ONLY</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP 3 MEMBER -->
+    <section class="section leaderboard" id="top-member">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">HALL OF FAME</span>
+            <h2>TOP 3 MEMBER <span class="crown-inline" aria-hidden="true">👑</span></h2>
+          </div>
+          <p class="section-head__desc">Member teratas AryaDnura. Peringkat bisa diatur lewat panel owner.</p>
+        </div>
+        <div class="podium" id="topPodium">
+          <!-- diisi dari /api/members (fallback 3 nama di app.js) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- DAFTAR MEMBER -->
+    <section class="section members-section" id="members">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">KOMUNITAS</span>
+            <h2>DAFTAR MEMBER</h2>
+          </div>
+          <div class="member-total"><strong id="memberTotal">3</strong> member terdaftar</div>
+        </div>
+        <div class="member-chips" id="memberChips">
+          <span class="member-chip member-chip--crown">👑 Bos Kevin</span>
+          <span class="member-chip member-chip--crown">👑 Bos Dito</span>
+          <span class="member-chip member-chip--crown">👑 Bos Riko</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU MOD -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">KATALOG MOD</span>
+            <h2>MENU PILIHAN MOD</h2>
+          </div>
+          <div class="auth-status" id="authStatus">
+            <span class="auth-status__dot"></span>
+            <span id="authStatusText">Belum login — detail khusus member</span>
+            <button class="btn btn--small btn--primary" id="menuAuthBtn" type="button">Login / Daftar Member</button>
+          </div>
+        </div>
+
+        <div class="cat-tabs" id="catTabs" role="tablist">
+          <button class="cat-tab is-active" type="button" data-cat="karakter" role="tab">
+            <span class="cat-tab__icon">🧑</span><span class="cat-tab__name">Karakter</span><span class="cat-tab__count" id="count-karakter">30</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="baju" role="tab">
+            <span class="cat-tab__icon">👕</span><span class="cat-tab__name">Baju / Outfit</span><span class="cat-tab__count" id="count-baju">618</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="mobil" role="tab">
+            <span class="cat-tab__icon">🏎️</span><span class="cat-tab__name">Mobil</span><span class="cat-tab__count" id="count-mobil">603</span>
+          </button>
+          <button class="cat-tab" type="button" data-cat="senjata" role="tab">
+            <span class="cat-tab__icon">🔫</span><span class="cat-tab__name">Senjata</span><span class="cat-tab__count" id="count-senjata">196</span>
+          </button>
+        </div>
+
+        <!-- TAMPILAN TANPA LOGIN: menu + teaser terkunci + suruh bayar -->
+        <div id="lockedView" class="locked-view">
+          <div class="locked-banner">
+            <div class="locked-banner__icon">🔒</div>
+            <div>
+              <h3 id="lockedTitle">Detail list Karakter khusus MEMBER</h3>
+              <p id="lockedDesc">Lihat semua nama & gambar item secara lengkap, pilih mod favoritmu, lalu kirim pesanan otomatis ke admin. Langganan <strong id="lockedPrice">Rp 1.200.000</strong> · <strong>Free Update</strong>.</p>
+            </div>
+            <div class="locked-banner__actions">
+              <button class="btn btn--primary" type="button" id="lockedPayBtn">Bayar &amp; Jadi Member</button>
+              <button class="btn btn--outline" type="button" id="lockedLoginBtn">Sudah Member? Login</button>
+            </div>
+          </div>
+          <div class="locked-teaser" id="lockedTeaser"></div>
+          <div class="locked-note">Ini tampilan pratinjau. <strong>1.447 item lengkap</strong> (30 karakter, 618 baju/outfit, 603 mobil, 196 senjata) terbuka setelah login member.</div>
+        </div>
+
+        <!-- TAMPILAN MEMBER: katalog penuh dengan gambar -->
+        <div id="memberView" class="member-view" hidden>
+          <div class="member-toolbar">
+            <div class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input type="search" id="searchInput" placeholder="Cari nama item, brand, tipe..." autocomplete="off" />
+            </div>
+            <div class="filter-row" id="filterRow"></div>
+            <div class="toolbar-count" id="resultCount">0 item</div>
+          </div>
+          <div class="mod-grid" id="modGrid"></div>
+          <div class="load-more-wrap">
+            <button class="btn btn--outline" id="loadMoreBtn" type="button" hidden>Muat lebih banyak</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA ORDER -->
+    <section class="section order-section" id="cara-order">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">CARA ORDER</span>
+            <h2>3 LANGKAH MUDAH</h2>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step__no">01</span><h3>Langganan Member</h3><p>Bayar <strong id="stepPrice">Rp 1.200.000</strong> via WhatsApp. Berlaku dengan <strong>free update</strong> kapan pun ada pembaruan mod.</p></div>
+          <div class="step"><span class="step__no">02</span><h3>Dapat ID &amp; Password</h3><p>Owner membuatkan akun member kamu. Login di web ini untuk membuka detail seluruh katalog mod.</p></div>
+          <div class="step"><span class="step__no">03</span><h3>Pilih &amp; Kirim Order</h3><p>Centang karakter, baju, mobil, senjata yang diinginkan. Pesan WhatsApp otomatis terisi lengkap dengan ID member kamu.</p></div>
+        </div>
+        <div class="order-cta">
+          <div>
+            <strong>Siap jadi member AryaDnura?</strong>
+            <p>Rp 1.200.000 sekali bayar · Free update · Akses 1.447 item</p>
+          </div>
+          <a class="btn btn--primary" id="bottomWaBtn" href="#">Chat Admin WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>ARYADNURA</strong> · GTA 6 Mod Menu untuk PS5 ORI. Katalog &amp; pemesanan member.</div>
+      <div class="footer-links"><a href="#menu">Menu</a><a href="#cara-order">Cara Order</a><a href="admin.html">Panel Owner</a></div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SELECTION BAR (member) -->
+  <div class="selection-bar" id="selectionBar" hidden>
+    <div class="container selection-bar__inner">
+      <div class="selection-bar__info"><span class="selection-bar__badge" id="selectionCount">0</span><span>item dipilih</span></div>
+      <div class="selection-bar__actions">
+        <button class="btn btn--small btn--ghost" id="savePicksBtn" type="button">Simpan Pilihan</button>
+        <button class="btn btn--small btn--ghost" id="clearPicksBtn" type="button">Hapus Semua</button>
+        <a class="btn btn--small btn--primary" id="waOrderBtn" href="#">Kirim Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal__close" id="loginClose" type="button" aria-label="Tutup">×</button>
+      <span class="kicker">AKSES MEMBER</span>
+      <h2 id="loginTitle">Login Member</h2>
+      <p class="modal__desc">Masukkan ID &amp; password yang diberikan owner setelah langganan.</p>
+      <form id="loginForm">
+        <label>ID Member<input type="text" id="loginUser" autocomplete="username" required placeholder="contoh: boskevin" /></label>
+        <label>Password<input type="password" id="loginPass" autocomplete="current-password" required placeholder="••••••" /></label>
+        <p class="form-error" id="loginError" hidden></p>
+        <button class="btn btn--primary btn--full" type="submit">Masuk ke Katalog</button>
+      </form>
+      <div class="modal__foot">Belum punya akun? <button type="button" id="modalPayBtn">Langganan Rp 1.200.000 (Free Update)</button></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

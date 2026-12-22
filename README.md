@@ -1,39 +1,37 @@
 ﻿# AryaDnura — GTA 6 Mod Menu (PS5 ORI)
 
-Website menu mod GTA VI untuk layanan **AryaDnura** (PS5 Original).  
-Customer bisa pilih sendiri mod dari menu (karakter, kendaraan, senjata, uang & progress, world), lalu lanjut langganan member.
+Website katalog & pemesanan member **AryaDnura GTA 6 Mod Menu untuk PS5 ORI**.
+Harga member **Rp 1.200.000** · **Free update**.
 
-## Konsep
-- Tampilan menu mod bergaya selector (kategori + toggle/pilih mod)
-- Customer centang mod yang diinginkan
-- Setelah pilih, diarahkan ke **Langganan Member**
-- Harga member: **Rp 1.200.000**
-- Benefit: **Free update**
+## Fitur utama
+- **Katalog lengkap 1.447 item + gambar** (sumber: thegtamap.com, gambar diunduh lokal ke `public/assets/img/`):
+  - 30 Karakter
+  - 618 Baju / Outfit (Lucia & Jason, 9 slot)
+  - 603 Mobil
+  - 196 Senjata
+- **Top 3 Member dengan mahkota** di halaman awal: Bos Kevin 👑, Bos Dito 👑, Bos Riko 👑 (bisa diubah owner).
+- **Daftar nama member** di halaman awal (dari database D1).
+- **Detail list mod khusus member**: pengunjung biasa melihat menu kategori + pratinjau terkunci + ajakan bayar; setelah login member, katalog penuh dengan pencarian, filter, pilihan item, simpan pilihan, dan order WhatsApp otomatis.
+- **Panel Owner** (`/admin`): buat ID + password member baru, reset password, atur mahkota top 3, aktifkan/nonaktifkan/hapus akun, salin kredensial untuk dikirim ke customer.
+- Database: **Cloudflare D1** (`aryadnura-members`), sesi login pakai cookie HttpOnly bertanda tangan HMAC + password PBKDF2-SHA256.
 
-## Fitur
-- Menu kategori: Karakter, Kendaraan, Senjata, Uang & Progress, World
-- Pilih banyak mod sekaligus
-- Ringkasan pilihan otomatis
-- Tombol WhatsApp dengan pesan otomatis (isi daftar mod + paket member)
-- Responsif (HP/desktop)
-- Static site (tanpa backend)
-
-## Cara pakai
-1. Buka website.
-2. Pilih mod dari menu.
-3. Ganti nomor WhatsApp tujuan (format `62...`) di bagian order.
-4. Klik **Chat WhatsApp & Langganan**.
-
-## Edit konten
-- Daftar mod & kategori: `app.js` (`CATEGORIES` dan `MODS`)
-- Harga member / teks: `app.js` (`PRICE_MEMBER_LABEL`) dan `index.html`
-- Nomor WA default: `app.js` (`WA_DEFAULT`) dan value input di `index.html`
+## Konfigurasi penting
+| Yang mau diubah | File / tempat |
+|---|---|
+| Nomor WhatsApp tujuan | `public/config.js` → `waNumber` (format `62...`) |
+| Harga / teks paket | `public/config.js` → `priceLabel` |
+| Katalog & gambar | `private/catalog.json` + `public/assets/img/` (regenerate: `node scripts/build-catalog.js`) |
+| Login Owner (default) | `aryadnura` / `AryaDnura#2026` — **ubah segera** lewat Panel Owner → *Edit / Reset Pass* |
+| Secret auth | Cloudflare Pages secret `AUTH_SECRET`, `ADMIN_USERNAME`, `ADMIN_PASSWORD` |
 
 ## Deploy
-Sudah bisa di-deploy sebagai Cloudflare Pages static site.
-- Build command: *(kosong)*
-- Output directory: `/`
+```powershell
+git add -A; git commit -m "update"; git push origin main
+npx wrangler pages deploy public --project-name aryadnuramodgta6 --branch main --commit-dirty=true
+```
+`wrangler.toml` sudah berisi binding D1 (`DB`) dan `pages_build_output_dir = "public"`.
+Skema & seed top 3: `schema.sql` (dijalankan via `npx wrangler d1 execute aryadnura-members --remote --file=schema.sql`).
 
 ## Catatan
-Website ini adalah menu/katalog layanan (tidak terhubung langsung ke aplikasi SaveGarage).  
-Bukan produk resmi dan tidak berafiliasi dengan Rockstar Games / Take-Two Interactive.
+- Ini katalog/menu order layanan, **tidak terhubung langsung** ke aplikasi game/SaveGarage.
+- Bukan produk resmi dan tidak berafiliasi dengan Rockstar Games / Take-Two Interactive.

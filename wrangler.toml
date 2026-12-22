@@ -1,0 +1,8 @@
+name = "aryadnuramodgta6"
+pages_build_output_dir = "public"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aryadnura-members"
+database_id = "6e29c273-adfc-4753-a08c-075a151b41c0"
